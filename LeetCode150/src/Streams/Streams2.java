@@ -1,4 +1,4 @@
-package LeetCode150Package;
+package Streams;
 
 import java.util.*;
 import java.util.stream.Collectors;
